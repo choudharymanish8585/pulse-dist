@@ -1,0 +1,29 @@
+{
+  "name": "Pulse",
+  "identifier": "com.choudharymanish.pulse.source",
+  "subtitle": "Your own library, on every screen",
+  "apps": [
+    {
+      "name": "Pulse",
+      "bundleIdentifier": "com.choudharymanish.pulse",
+      "developerName": "Manish Choudhary",
+      "subtitle": "Your own library, on every screen",
+      "localizedDescription": "Pulse plays your own library on a phone, a tablet, a Mac and a TV: one place for films and shows, with profiles, subtitles and Continue Watching shared across every device.",
+      "iconURL": "https://pulse-lkkigr30as.pulseiptvstreaming.workers.dev/icon-512.png",
+      "tintColor": "1E6F6B",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27",
+          "localizedDescription": "# Pulse 1.0.0\n\nBuilt 2026-12-27 15:56 UTC from pulse-app commit `fe5bb25`.\n\n| File | What it is |\n|---|---|\n| `Pulse.ipa` | iPhone and iPad. Unsigned - SideStore signs it with the installer's Apple ID. |\n\nInstall instructions: ../README.md",
+          "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.0/Pulse.ipa",
+          "size": 1196838,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "_sourceURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/source.json"
+}
