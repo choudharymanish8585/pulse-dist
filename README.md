@@ -1,17 +1,49 @@
-# Pulse
+# Pulse releases
 
-Pulse plays your own library on a phone, a tablet, a Mac and a TV.
+Each `v<version>/` folder holds one release: the iPhone/iPad app and the Mac app, built from one
+commit, with a `RELEASE.md` saying which.
 
-Apple does not allow an app like this in the App Store, so it is installed by *sideloading* - putting
-it on the phone yourself, signed with your own Apple ID. The app then has to be re-signed every seven
-days, which is what SideStore automates. That is the reason for the setup below.
+Apple does not let an app like Pulse go in the App Store, so it is installed by *sideloading* —
+putting the app on the phone yourself, signed with your own Apple ID. The app then has to be
+re-signed every seven days, which is what SideStore automates. That is the reason for all the
+machinery below.
 
-This repository holds the built apps only. Each `v<version>/` folder is one release.
+---
 
-**Source address for SideStore:**
+# Part 1 — Making a release (you)
+
 ```
-https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/source.json
+./scripts/new-version-release.sh 1.2.0              build and stage
+./scripts/new-version-release.sh 1.2.0 --publish    also make it installable by other people
 ```
+
+The script refuses to run with uncommitted changes, so a version number always points at a commit.
+It builds the web bundle, the iOS app and the Mac app, writes `releases/v1.2.0/`, regenerates the
+source feed and commits. It does not push: run `git push origin main` yourself.
+
+`--publish` additionally copies the build into `public/` and deploys the hosting Worker. **At that
+point anyone who has the address can download it** — the phones installing it have no credentials to
+present, so the download cannot be gated. The address has a random part so it is not guessable, but
+that is obscurity, not a lock. Leave `--publish` off for a build you only want on your own devices.
+
+One build covers iPhone and iPad: the app is universal and SideStore installs the same file on both.
+The Mac app is a separate binary from the same source.
+
+### Versioning
+
+Plain `major.minor.patch`. The number goes into the app, so a phone can tell one build from the next
+and SideStore can offer an update. Bump the patch for fixes, the minor for anything people will
+notice, the major when you decide it is warranted.
+
+### Where things go
+
+| Path | What |
+|---|---|
+| `releases/v1.2.0/Pulse.ipa` | iPhone and iPad, unsigned |
+| `releases/v1.2.0/Pulse-macOS.zip` | the Mac app |
+| `releases/v1.2.0/RELEASE.md` | what it is and which commit it came from |
+| `public/source.json` | the feed SideStore reads (regenerated every release) |
+| `public/releases/v1.2.0/` | only after `--publish`: the copies that get served |
 
 ---
 
