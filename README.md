@@ -29,6 +29,14 @@ that is obscurity, not a lock. Leave `--publish` off for a build you only want o
 One build covers iPhone and iPad: the app is universal and SideStore installs the same file on both.
 The Mac app is a separate binary from the same source.
 
+### What SideStore shows
+
+- **What's new** under each version comes from `releases/v<version>/NOTES.md`. Write `releases/NEXT.md`
+  before releasing to word it yourself; otherwise the script lists the headline of every commit since
+  the last release.
+- The tagline ("What the world is watching"), description and colour are in
+  `scripts/make-source-json.py`. Pulse's page has no screenshots, by choice.
+
 ### Versioning
 
 Plain `major.minor.patch`. The number goes into the app, so a phone can tell one build from the next

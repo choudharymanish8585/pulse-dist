@@ -1,7 +1,7 @@
 {
   "name": "Pulse",
   "identifier": "com.choudharymanish.pulse.source",
-  "subtitle": "Your own library, on every screen",
+  "subtitle": "What the world is watching",
   "description": "Pulse for iPhone, iPad and Mac. Add this source once and SideStore offers every new version as an update.",
   "iconURL": "https://pulse-lkkigr30as.pulseiptvstreaming.workers.dev/icon-512.png",
   "tintColor": "f5a948",
@@ -13,12 +13,11 @@
       "name": "Pulse",
       "bundleIdentifier": "com.choudharymanish.pulse",
       "developerName": "Manish Choudhary",
-      "subtitle": "Your own library, on every screen",
+      "subtitle": "What the world is watching",
       "localizedDescription": "Your films, shows and live channels, on every screen you own.\n\n\u2022 Home made for you: Continue Watching, Top 10, picks from what you watch, and rows in your languages.\n\u2022 One title, every version: choose the audio language and quality on the title page or while watching.\n\u2022 Live TV that feels at home on each device: favourites, recently watched, what's on now and next.\n\u2022 A player built for Pulse: subtitles in your languages with timing you can nudge, next episode at the credits, Picture in Picture, AirPlay and lock-screen controls.\n\u2022 Downloads to watch offline on iPhone and iPad.\n\u2022 Profiles for everyone, including kids profiles held to an age.\n\u2022 Pick up on the TV where you left off on the phone, and the other way round.\n\nSign in with a code from your Pulse account to start.",
       "iconURL": "https://pulse-lkkigr30as.pulseiptvstreaming.workers.dev/icon-512.png",
       "tintColor": "f5a948",
       "category": "entertainment",
-      "screenshots": [],
       "versions": [
         {
           "version": "1.0.6",
