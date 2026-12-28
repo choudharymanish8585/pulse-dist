@@ -14,6 +14,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.4",
+          "date": "2026-12-28",
+          "localizedDescription": "# Pulse 1.0.4\n\nBuilt 2026-12-28 01:43 UTC from commit `707416d`.\n\n| File | What it is |\n|---|---|\n| `Pulse.ipa` | iPhone and iPad. Unsigned - SideStore signs it with the installer's Apple ID. |\n| `Pulse-macOS.zip` | The Mac app. Unzip into /Applications. |\n\nInstall instructions: ../README.md",
+          "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.4/Pulse.ipa",
+          "size": 1199994,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.3",
           "date": "2026-12-27",
           "localizedDescription": "# Pulse 1.0.3\n\nBuilt 2026-12-27 20:39 UTC from commit `1810599`.\n\n| File | What it is |\n|---|---|\n| `Pulse.ipa` | iPhone and iPad. Unsigned - SideStore signs it with the installer's Apple ID. |\n| `Pulse-macOS.zip` | The Mac app. Unzip into /Applications. |\n\nInstall instructions: ../README.md",
