@@ -2,21 +2,28 @@
   "name": "Pulse",
   "identifier": "com.choudharymanish.pulse.source",
   "subtitle": "Your own library, on every screen",
+  "description": "Pulse for iPhone, iPad and Mac. Add this source once and SideStore offers every new version as an update.",
+  "iconURL": "https://pulse-lkkigr30as.pulseiptvstreaming.workers.dev/icon-512.png",
+  "tintColor": "f5a948",
+  "featuredApps": [
+    "com.choudharymanish.pulse"
+  ],
   "apps": [
     {
       "name": "Pulse",
       "bundleIdentifier": "com.choudharymanish.pulse",
       "developerName": "Manish Choudhary",
       "subtitle": "Your own library, on every screen",
-      "localizedDescription": "Pulse plays your own library on a phone, a tablet, a Mac and a TV: one place for films and shows, with profiles, subtitles and Continue Watching shared across every device.",
+      "localizedDescription": "Your films, shows and live channels, on every screen you own.\n\n\u2022 Home made for you: Continue Watching, Top 10, picks from what you watch, and rows in your languages.\n\u2022 One title, every version: choose the audio language and quality on the title page or while watching.\n\u2022 Live TV that feels at home on each device: favourites, recently watched, what's on now and next.\n\u2022 A player built for Pulse: subtitles in your languages with timing you can nudge, next episode at the credits, Picture in Picture, AirPlay and lock-screen controls.\n\u2022 Downloads to watch offline on iPhone and iPad.\n\u2022 Profiles for everyone, including kids profiles held to an age.\n\u2022 Pick up on the TV where you left off on the phone, and the other way round.\n\nSign in with a code from your Pulse account to start.",
       "iconURL": "https://pulse-lkkigr30as.pulseiptvstreaming.workers.dev/icon-512.png",
-      "tintColor": "1E6F6B",
+      "tintColor": "f5a948",
       "category": "entertainment",
+      "screenshots": [],
       "versions": [
         {
           "version": "1.0.6",
           "date": "2026-12-28",
-          "localizedDescription": "# Pulse 1.0.6\n\nBuilt 2026-12-28 05:53 UTC from commit `b34469d`.\n\n| File | What it is |\n|---|---|\n| `Pulse.ipa` | iPhone and iPad. Unsigned - SideStore signs it with the installer's Apple ID. |\n| `Pulse-macOS.zip` | The Mac app. Unzip into /Applications. |\n\nInstall instructions: ../README.md",
+          "localizedDescription": "What's new\n\n\u2022 Live TV: full screen keeps playing the channel you were watching, with no wait to reconnect, and closing it goes back to the channel page still playing.\n\u2022 Live TV: the Channels list in the player shows your favourites, then recently watched.\n\u2022 iPhone: the app stays upright; only the player turns sideways.\n\u2022 Mac: scrolling no longer closes what you're watching. Close with the back button, Esc or \u2318W. Picture in Picture is here too.\n\u2022 Live channels no longer offer subtitles that can't be found.\n\u2022 The profile screen on iPhone no longer scrolls into empty space.",
           "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.6/Pulse.ipa",
           "size": 1205588,
           "minOSVersion": "17.0"
@@ -24,7 +31,7 @@
         {
           "version": "1.0.5",
           "date": "2026-12-28",
-          "localizedDescription": "# Pulse 1.0.5\n\nBuilt 2026-12-28 05:39 UTC from commit `ff3d08c`.\n\n| File | What it is |\n|---|---|\n| `Pulse.ipa` | iPhone and iPad. Unsigned - SideStore signs it with the installer's Apple ID. |\n\nThe Mac app for this version follows separately.\n\nInstall instructions: ../README.md",
+          "localizedDescription": "What's new\n\n\u2022 Live TV: full screen carries on with the channel playing on the page instead of starting it again.\n\u2022 iPhone: the app stays upright; only the player turns sideways.\n\u2022 Mac: scrolling no longer closes what you're watching.",
           "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.5/Pulse.ipa",
           "size": 1204651,
           "minOSVersion": "17.0"
@@ -32,7 +39,7 @@
         {
           "version": "1.0.4",
           "date": "2026-12-28",
-          "localizedDescription": "# Pulse 1.0.4\n\nBuilt 2026-12-28 01:43 UTC from commit `707416d`.\n\n| File | What it is |\n|---|---|\n| `Pulse.ipa` | iPhone and iPad. Unsigned - SideStore signs it with the installer's Apple ID. |\n| `Pulse-macOS.zip` | The Mac app. Unzip into /Applications. |\n\nInstall instructions: ../README.md",
+          "localizedDescription": "What's new\n\n\u2022 Films and episodes start and resume reliably on a slow connection instead of giving up.\n\u2022 Playback picks up again by itself after the connection drops.",
           "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.4/Pulse.ipa",
           "size": 1199994,
           "minOSVersion": "17.0"
