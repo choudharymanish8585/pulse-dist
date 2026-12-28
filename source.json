@@ -20,6 +20,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.7",
+          "date": "2026-12-28",
+          "localizedDescription": "What's new\n\n\u2022 Skip Intro and Skip Recap: a button appears for 10 seconds when an intro or recap starts. Press it to jump ahead; leave it and nothing changes. It comes back with the player controls.\n\u2022 Scenes after the credits: Pulse tells you when a movie has one, and offers to skip the credits straight to it when it knows where it is.\n\u2022 Next episode: the card at the credits fills over 10 seconds and plays on by itself. It waits for a scene after the credits first.\n\u2022 The seek bar marks the intro and the credits.\n\u2022 The player's buttons use Pulse's amber instead of blue.\n\u2022 Settings: a new About section credits where title details and skip times come from.",
+          "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.7/Pulse.ipa",
+          "size": 1219437,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.6",
           "date": "2026-12-28",
           "localizedDescription": "What's new\n\n\u2022 Live TV: full screen keeps playing the channel you were watching, with no wait to reconnect, and closing it goes back to the channel page still playing.\n\u2022 Live TV: the Channels list in the player shows your favourites, then recently watched.\n\u2022 iPhone: the app stays upright; only the player turns sideways.\n\u2022 Mac: scrolling no longer closes what you're watching. Close with the back button, Esc or \u2318W. Picture in Picture is here too.\n\u2022 Live channels no longer offer subtitles that can't be found.\n\u2022 The profile screen on iPhone no longer scrolls into empty space.",
