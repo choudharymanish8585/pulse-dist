@@ -20,6 +20,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.8",
+          "date": "2026-12-29",
+          "localizedDescription": "What's new\n\n\u2022 The player shows how much you've watched on the left of the seek bar, beside the time left on the right.\n\u2022 Continue Watching carries a show on: after you finish an episode it shows the next one, and after a season's last episode the first of the next season.",
+          "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.8/Pulse.ipa",
+          "size": 1219934,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.7",
           "date": "2026-12-28",
           "localizedDescription": "What's new\n\n\u2022 Skip Intro and Skip Recap: a button appears for 10 seconds when an intro or recap starts. Press it to jump ahead; leave it and nothing changes. It comes back with the player controls.\n\u2022 Scenes after the credits: Pulse tells you when a movie has one, and offers to skip the credits straight to it when it knows where it is.\n\u2022 Next episode: the card at the credits fills over 10 seconds and plays on by itself. It waits for a scene after the credits first.\n\u2022 The seek bar marks the intro and the credits.\n\u2022 The player's buttons use Pulse's amber instead of blue.\n\u2022 Settings: a new About section credits where title details and skip times come from.",
