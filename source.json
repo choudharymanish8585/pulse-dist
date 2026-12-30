@@ -20,9 +20,17 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.10",
+          "date": "2026-12-30",
+          "localizedDescription": "What's new\n\n\u2022 Skip Intro shows up as the intro starts, even when the episode opens with it.",
+          "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.10/Pulse.ipa",
+          "size": 1220553,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.9",
           "date": "2026-12-30",
-          "localizedDescription": "What's new\n\n\u2022 Skip Intro and Skip Recap now stay up for 5 seconds instead of 10.",
+          "localizedDescription": "What's new\n\n\u2022 Small fixes.",
           "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.9/Pulse.ipa",
           "size": 1219770,
           "minOSVersion": "17.0"
