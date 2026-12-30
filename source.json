@@ -20,6 +20,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.9",
+          "date": "2026-12-30",
+          "localizedDescription": "What's new\n\n\u2022 Skip Intro and Skip Recap now stay up for 5 seconds instead of 10.",
+          "downloadURL": "https://raw.githubusercontent.com/choudharymanish8585/pulse-dist/main/v1.0.9/Pulse.ipa",
+          "size": 1219770,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.8",
           "date": "2026-12-29",
           "localizedDescription": "What's new\n\n\u2022 The player shows how much you've watched on the left of the seek bar, beside the time left on the right.\n\u2022 Continue Watching carries a show on: after you finish an episode it shows the next one, and after a season's last episode the first of the next season.",
